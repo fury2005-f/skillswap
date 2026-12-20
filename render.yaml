@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: skillswap
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run build && npm ci --prefix server
+    startCommand: node server/src/index.js
+    envVars:
+      - key: NODE_VERSION
+        value: 22.20.0
