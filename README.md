@@ -24,7 +24,7 @@ Users claim skills at signup or via `POST /api/skills/claim`, then pass a short 
 
 ## Deploy
 
-[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy)
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/fury2005-f/skillswap)
 
 Or in Render: New, Blueprint, then pick this repository (`render.yaml`). The free plan has no persistent disk,
 so the database resets to the demo data when the service restarts.
