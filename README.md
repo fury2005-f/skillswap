@@ -2,6 +2,8 @@
 
 > Built for a hackathon.
 
+Live demo: https://skillswap-5etv.onrender.com (free plan: the first visit after a quiet spell takes about a minute, and data resets on restart).
+
 Peer-to-peer learning: post a request, offer points, and earn points by mentoring.
 
 React front end, Express API, SQLite database (built into Node 22.13+).
